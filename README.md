@@ -6,8 +6,8 @@ I work on empirical asset pricing, mostly factor models and regime switching, an
 data problems that come before any of it. Most filings that matter were never meant to be
 read by a machine, and a good part of my work is making them readable.
 
-The three repositories here come out of research I did at Bordeaux School of Economics,
-as a research assistant on a project about mutual funds and climate.
+What follows comes out of my academic research, and out of methods I adapted while working
+as a research assistant.
 
 ### Projects
 
@@ -27,9 +27,9 @@ Asks whether letting correlations move with market conditions improves a minimum
 portfolio. The short answer is that better forecasts do not always mean less realised risk,
 which was the point of the paper.
 
-### Now
+### Currently
 
-Looking for a six-month end-of-studies internship from January 2027, in systematic asset
-management or quantitative research.
+Working on satellite data applied to agricultural commodities, reading observations of the
+growing regions to build price signals on coffee. Not published yet.
 
 loic11.grandry16@gmail.com
